@@ -20,6 +20,34 @@ Computer Vision & Image Processing Developer
 - 🌐 Familiar with frontend development using React.
 - 🚀 Interested in building intelligent solutions for real-world problems.
 
+
+### 🎓 Education
+
+- **M.Sc. in Artificial Intelligence**
+  - Shahid Beheshti University, Tehran
+  - Currently Studying
+
+- **Bachelor's Degree**
+  - University of Shahrekord
+  - Graduated: Summer 2024
+
+### 📚 Relevant Academic Coursework
+
+- Machine Learning
+- Neural Networks
+- Digital Image Processing
+- Computer Vision
+- Pattern Recognition
+- Big Data
+
+### 🔬 Research & Technical Exploration
+
+**Linux Kernel & Security**
+
+- Research on Fedora Linux Kernel
+- SELinux Module Development
+- Manual Creation of SELinux Modules
+
 ### 🛠️ Tech Stack
 
 **Programming Languages**
