@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm Mehdi Yazdani 👋</h1>
+<h1 align="center">Hi, I'm Mahdi Yazdani 👋</h1>
 
 <h3 align="center">
 Computer Vision & Image Processing Developer
