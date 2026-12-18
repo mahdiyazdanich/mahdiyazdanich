@@ -6,45 +6,67 @@ Computer Vision & Image Processing Developer
 </h3>
 
 <p align="center">
-  Building practical solutions through Computer Vision,
-  Image Processing, and Artificial Intelligence.
+  Interested in Computer Vision, Image Processing,
+  Deep Learning, and Visual AI.
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 My primary focus is Computer Vision and Image Processing.
-- 🧠 Interested in AI-powered visual systems and real-world applications.
-- 💻 I work on practical programming and image analysis projects.
-- 🌐 I also have experience building frontend applications with React.
-- 🚀 Passionate about learning, experimenting, and solving technical problems.
+- 🔭 Focused on Computer Vision and Digital Image Processing.
+- 🧠 Working with image analysis and machine learning techniques.
+- 💻 Developing practical projects using Python and C++.
+- 🌐 Familiar with frontend development using React.
+- 🚀 Interested in building intelligent solutions for real-world problems.
 
-### 🎯 Core Areas
+### 🛠️ Tech Stack
 
-- Computer Vision
-- Digital Image Processing
-- Image Analysis
-- Visual Artificial Intelligence
-- Frontend Development
+**Programming Languages**
 
-### 🛠️ Technical Skills
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
 
-<!-- We'll add your confirmed programming languages,
-frameworks, and libraries here. -->
+**Computer Vision, Data & Machine Learning**
 
-### 📂 Featured Projects
+<p>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
 
-<!-- Add your best Computer Vision and Image Processing
-projects here as they become available. -->
+**Frontend Development**
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+</p>
+
+**Tools & Version Control**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+### 📌 Featured Projects
+
+<!-- Add your best Computer Vision and Image Processing projects here. -->
 
 ### 📫 Connect With Me
 
-- GitHub: [My GitHub Profile](https://github.com/mahdiyazdanich)
-- LinkedIn: Coming soon
+- GitHub: [Mehdi Yazdani](https://github.com/mahdiyazdanich)
 
 ---
 
 <p align="center">
-  <i>Learning, Building, and Improving Every Day.</i>
+  <i>Building, Learning, and Exploring the World of Computer Vision.</i>
 </p>
